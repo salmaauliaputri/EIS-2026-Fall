@@ -35,15 +35,17 @@ students:
     photo: revyindahagustin.png
     nim: "12550322928"
   
-  # - name: Aisyah Putri
-  #   github: aisyahputri
-  #   photo: aisyahputri.png
-  #   nim: "1215001001"
-  #   note: Class representative
+  - name: Aisyah Putri
+    github: aisyahputri
+    photo: aisyahputri.png
+    nim: "1215001001"
+    note: Class representative
+  
   - name: Sutriana Fajria
     github: sutrianafajria
     photo: sutrianafajria.png
     nim: "12550322538"
+    
   - name: Marsela Nur Zahrani Adma
     github: marselanurzahraniadma
     photo: marselanurzahraniadma.png
@@ -109,11 +111,6 @@ students:
     photo: ViolynDamaChiskania.png
     nim: "12550321113"
 
- -  name: Hafis Datul Jannah
-    github: "12550312302-wq"
-    photo: 12550312302-wq.png
-    nim: "12550312302"
-
   - name: Ilham Ramadhan
     github: Ilham-Ramadhan-SIF
     photo: Ilham-Ramadhan-SIF.png
@@ -144,5 +141,38 @@ students:
     photo: salmaauliaputri.png
     nim: "12550324903"
 
+  - name: Aisyah Amelia Putri
+    github: aisyahameliaputri
+    photo: aisyahameliaputri.png
+    nim: "12550322781"
 
+  - name: Gita Alfiana Yuswanda
+    github: gitaalfiana
+    photo: gitaalfiana.png
+    nim: "12550322792"
+
+  - name: Abdiel Maulana Zulfan
+    github: AbdielMaulanaZulfan
+    photo: AbdielMaulanaZulfan.png
+    nim: "12550314959"
+
+  - name: Candra Pratama
+    github: candrapratama-sif
+    photo: candrapratama.png
+    nim: "12550312569"
+
+  - name: Taufiqurrahman Adz-Zikri
+    github: TaufiqurrahmanAdzZikri
+    photo: TaufiqurrahmanAdz-Zikri.png
+    nim: "12550312592"
+
+  - name: Raja Ajitu Arda
+    github: RajaAjituarda
+    photo: rajajitu.png
+    nim: "12550312400"
+
+  - name: Muhammad Fatih Fadlil Hanif
+    github: MuhammadFatihFadlilHanif
+    photo: MuhammadFatihFadlilHanif.png.png
+    nim: "12550315303"
 
